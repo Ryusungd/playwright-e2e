@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Playwright test results & reports
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# SuperClaude (별도 git 저장소)
+SuperClaude/
